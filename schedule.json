@@ -1,5 +1,5 @@
 {
-  "version": "1.0"
+  "version": "1.0",
   "stations": [
     {"name": "Midnight Mix", "url": "https://stream.radioparadise.com/ajr-mp3-128"},
     {"name": "Late Night", "url": "https://listen.181fm.com/181-acidjazz_128k.mp3"},
