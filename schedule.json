@@ -1,17 +1,17 @@
 {
   "version": "1.0"
   "stations": [
-    {"name": "Midnight Mix", "url": "http://url-1.mp3"},
-    {"name": "Late Night", "url": "http://url-2.mp3"},
-    {"name": "Early Bird", "url": "http://url-3.mp3"},
-    {"name": "Morning Show", "url": "http://url-4.mp3"},
-    {"name": "Mid Morning", "url": "http://url-1.mp3"},
-    {"name": "Noon Hits", "url": "http://url-2.mp3"},
-    {"name": "Afternoon Hits", "url": "http://url-3.mp3"},
-    {"name": "Drive Time", "url": "http://url-4.mp3"},
-    {"name": "Evening Chill", "url": "http://url-1.mp3"},
-    {"name": "Prime Time", "url": "http://url-2.mp3"},
-    {"name": "Night Owls", "url": "http://url-3.mp3"},
+    {"name": "Midnight Mix", "url": "https://stream.radioparadise.com/ajr-mp3-128"},
+    {"name": "Late Night", "url": "https://listen.181fm.com/181-acidjazz_128k.mp3"},
+    {"name": "Early Bird", "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/KLPXFM.mp3"},
+    {"name": "Morning Show", "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/KKJZFM.mp3"},
+    {"name": "Mid Morning", "url": "http://playerservices.streamtheworld.com/api/livestream-redirect/KWYEFM.mp3"},
+    {"name": "Noon Hits", "url": "http://playerservices.streamtheworld.com/api/livestream-redirect/KOBQFM.mp3"},
+    {"name": "Afternoon Hits", "url": "https://17843.live.streamtheworld.com/KFRRFM.mp3"},
+    {"name": "Drive Time", "url": "http://17853.live.streamtheworld.com/KJFXFM.mp3"},
+    {"name": "Evening Chill", "url": "https://listen.181fm.com/181-fusionjazz_128k.mp3"},
+    {"name": "Prime Time", "url": "https://audio5.orpanc.net/wdnyfm-proc.mp3"},
+    {"name": "Night Owls", "url": "http://jking.cdnstream1.com/b22139_128mp3"},
     {"name": "Sleep Aid", "url": "https://radio.mp3islam.com/listen/quran_radio/radio.mp3"} 
   ]
 }
