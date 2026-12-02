@@ -1,7 +1,7 @@
 {
   "version": "1.0",
   "stations": [
-    {"name": "Midnight Mix", "url": "https://stream.radioparadise.com/ajr-mp3-128"},
+    {"name": "Midnight Mix", "url": "https://stream.radioparadise.com/mp3-128"},
     {"name": "Late Night", "url": "https://listen.181fm.com/181-acidjazz_128k.mp3"},
     {"name": "Early Bird", "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/KLPXFM.mp3"},
     {"name": "Morning Show", "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/KKJZFM.mp3"},
