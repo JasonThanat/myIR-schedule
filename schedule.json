@@ -1,0 +1,17 @@
+{
+  "version": "1.0"
+  "stations": [
+    {"name": "Midnight Mix", "url": "http://url-1.mp3"},
+    {"name": "Late Night", "url": "http://url-2.mp3"},
+    {"name": "Early Bird", "url": "http://url-3.mp3"},
+    {"name": "Morning Show", "url": "http://url-4.mp3"},
+    {"name": "Mid Morning", "url": "http://url-1.mp3"},
+    {"name": "Noon Hits", "url": "http://url-2.mp3"},
+    {"name": "Afternoon Hits", "url": "http://url-3.mp3"},
+    {"name": "Drive Time", "url": "http://url-4.mp3"},
+    {"name": "Evening Chill", "url": "http://url-1.mp3"},
+    {"name": "Prime Time", "url": "http://url-2.mp3"},
+    {"name": "Night Owls", "url": "http://url-3.mp3"},
+    {"name": "Sleep Aid", "url": "https://radio.mp3islam.com/listen/quran_radio/radio.mp3"} 
+  ]
+}
