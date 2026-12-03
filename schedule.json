@@ -6,7 +6,7 @@
     {"name": "Early Bird", "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/KLPXFM.mp3"},
     {"name": "Morning Show", "url": "https://stream.radioparadise.com/mp3-128"},
     {"name": "Mid Morning", "url": "http://playerservices.streamtheworld.com/api/livestream-redirect/KWYEFM.mp3"},
-    {"name": "Noon Hits", "url": "https://stream.radioparadise.com/mp3-128"},
+    {"name": "Noon Hits", "url": "http://jking.cdnstream1.com/b22139_128mp3"},
     {"name": "Afternoon Hits", "url": "https://listen.181fm.com/181-acidjazz_128k.mp3"},
     {"name": "Drive Time", "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/KLPXFM.mp3"},
     {"name": "Evening Chill", "url": "https://listen.181fm.com/181-fusionjazz_128k.mp3"},
